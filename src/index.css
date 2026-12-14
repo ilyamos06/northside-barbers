@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+}
+
+body {
+  @apply bg-stone-50 text-stone-800 antialiased;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50 bg-amber-700 text-white hover:bg-amber-800;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center rounded px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50 bg-stone-900 text-white hover:bg-stone-700;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50 border border-stone-300 bg-white text-stone-800 hover:bg-stone-100;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center rounded border border-white px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-stone-900;
+  }
+
+  .input {
+    @apply w-full rounded border border-stone-300 bg-white px-3 py-2 text-sm outline-none focus:border-amber-600 focus:ring-1 focus:ring-amber-600;
+  }
+
+  .input-error {
+    @apply border-red-500 focus:border-red-500 focus:ring-red-500;
+  }
+
+  .label {
+    @apply mb-1 block text-sm font-medium text-stone-700;
+  }
+
+  .error-text {
+    @apply mt-1 text-sm text-red-600;
+  }
+
+  .page-title {
+    @apply font-display text-3xl uppercase tracking-wide text-stone-900 md:text-4xl;
+  }
+
+  .section-title {
+    @apply font-display text-2xl uppercase tracking-wide text-stone-900;
+  }
+}
